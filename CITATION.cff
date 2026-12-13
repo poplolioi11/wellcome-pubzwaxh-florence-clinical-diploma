@@ -1,0 +1,39 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "佛羅倫斯醫師臨床考核核可文憑空白印式（約1800–1810年） / Diploma approbationis in clinica: Blank Medical Qualification Form (c. 1800-1810) - Wellcome Collection, London (EPH++76:7)",
+  "version": "0.2.0",
+  "message": "Cite the fixed version and source canvas or line identifier.",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "abstract": "Diploma approbationis in clinica is a blank Latin printed form associated with the qualification of medical practitioners in Florence, held by Wellcome Collection, London (EPH++76:7). The catalogue estimates a date between 1800 and 1810; the surviving form contains no filled recipient name, signature or exact issue date. The recto describes study, examination and the recognition of fitness to practise by the physicians and examiners of Florence, with a coat of arms and decorated initial. The folded outer title appears on the verso. The source supports Italian medical history, the history of medical education, professional qualification, documentary forms and Latin medical culture.\n\nThe dataset transcribes both original-size digitized faces of this folded sheet, in 13 source-linked text units. Structured JSON distinguishes an unfilled recipient field from damaged or unprocessed text, and records printed punctuation, the decorated initial, source lines and uncertainties. Diplomatic and continuous-reading TXT, TEI P5 XML, a source-mark TSV and citation metadata accompany it. Reversed impressions and non-lexical graphics are excluded from duplicate text; AI-assisted independent readings and source-image adjudication were undertaken without human double collation or expert certification.",
+  "keywords": [
+    "醫學史",
+    "History of Medicine",
+    "義大利醫學史",
+    "Italian Medical History",
+    "佛羅倫斯",
+    "Florence",
+    "醫學教育",
+    "Medical Education",
+    "醫師資格",
+    "Medical Licensing",
+    "醫療職業",
+    "Medical Professions",
+    "歷史文書",
+    "Historical Documents",
+    "拉丁文",
+    "Latin",
+    "醫學拉丁語",
+    "Medical Latin",
+    "數位人文",
+    "Digital Humanities"
+  ],
+  "doi": "10.5281/zenodo.25151899",
+  "url": "https://doi.org/10.5281/zenodo.25151899"
+}

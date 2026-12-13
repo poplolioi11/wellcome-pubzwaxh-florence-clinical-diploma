@@ -1,0 +1,346 @@
+{
+  "schema": "antique-trial-transcription/1",
+  "title": "佛羅倫斯醫師臨床考核核可文憑空白印式（約1800–1810年） / Diploma approbationis in clinica: Blank Medical Qualification Form (c. 1800-1810) - Wellcome Collection, London (EPH++76:7)",
+  "version": "0.2.0",
+  "publication_status": "version-doi-assigned-before-publication",
+  "quality": "all-canvas-image-adjudicated",
+  "human_full_collation": "not-performed",
+  "source": {
+    "title": "Diploma approbationis in clinica",
+    "catalogue": "https://wellcomecollection.org/works/pubzwaxh",
+    "manifest": "https://iiif.wellcomecollection.org/presentation/v2/b28567936",
+    "manifest_sha256": "094c6691fe2589fe76bcfe2e0c9eb97f3c6195f29c0c80fb30df58df3c7b65cd",
+    "institution": "Wellcome Collection, London",
+    "shelfmark": "EPH++76:7; b28567936",
+    "language": "la"
+  },
+  "pages": [
+    {
+      "id": "https://iiif.wellcomecollection.org/presentation/b28567936/canvases/B28567936_0001.JP2",
+      "label": "Recto - credential form",
+      "image_sha256": "834af3fee96274f6f688e2ab0c26937e99bd64b1676197117aaedc462e2c77b0",
+      "state": "reviewed",
+      "note": "The full recto and upper right margin show a lightly handwritten number 85480, not a filled legal or identity field; no function asserted. This is a non-text engraved crown, composite shield, flanking standards and chain decoration with small stylized figures. No legible verbal inscription present. The paper crease across the middle does not supply missing text; no invented transcription. Three actual title lines: UNIVERSIS, ET SINGULIS; PRAESENTES LITTERAS VISURIS, LECTURIS, ET AUDITURIS; SALUTEM IN DOMINO. In the letterspaced first title the visual clearance before comma is typography, not an added word; punctuation glyphs retained with lexical spacing. All seven printed physical lines read from complete body region plus both overlapping details. Retain printed orthography, source hyphens and case, use conventional word spacing around punctuation where print tracking varies. The two adjacent blank areas form one unfilled name field, not two fields or a gap; no date/signature observed in the remaining recto. At the left recto margin the reverse-orientation uninked pressure impression visually matches the outer folded title from verso. It is not additional recto prose. Other blank paper and the missing corner do not intersect the printed main text.",
+      "columns": [
+        {
+          "id": "p0001-r01-l001",
+          "text": "85480",
+          "layer": "paratext",
+          "in_reading": false,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [
+            {
+              "form": "·",
+              "kind": "possible-later-mark",
+              "position": "isolated dark point at right of handwritten number",
+              "after": 5,
+              "certainty": "uncertain",
+              "display": ""
+            }
+          ],
+          "source_kind": "paratext",
+          "structural_note": "Later handwritten accession-like digits in recto right margin; no legal field or date inferred. Isolated right dot may be incidental.",
+          "source_region_bbox": [
+            5398,
+            668,
+            5945,
+            910
+          ],
+          "region": "later-margin-number"
+        },
+        {
+          "id": "p0001-r03-l001",
+          "text": "UNIVERSIS, ET SINGULIS",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            1381,
+            1936,
+            5142,
+            2667
+          ],
+          "region": "three-main-title-lines"
+        },
+        {
+          "id": "p0001-r03-l002",
+          "text": "PRAESENTES LITTERAS VISURIS, LECTURIS, ET AUDITURIS",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            1381,
+            1936,
+            5142,
+            2667
+          ],
+          "region": "three-main-title-lines"
+        },
+        {
+          "id": "p0001-r03-l003",
+          "text": "SALUTEM IN DOMINO",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            1381,
+            1936,
+            5142,
+            2667
+          ],
+          "region": "three-main-title-lines"
+        },
+        {
+          "id": "p0001-r04-l001",
+          "text": "RAtioni congruit, ut qui multiplicibus virtutum donis insigniti cernuntur, et pro salute publica pervigilant, condignis",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [
+            {
+              "form": "R",
+              "kind": "illustrated-initial",
+              "position": "first glyph of the body, ornate R aligned across the first six lines",
+              "after": 0,
+              "certainty": "clear",
+              "display": ""
+            }
+          ],
+          "source_kind": "line",
+          "graphic_observations": [
+            {
+              "position": "left of first six lines",
+              "kind": "decorated-initial",
+              "description": "Large rectangular engraved R with tree, building and tower, forming the first letter of RAtioni."
+            }
+          ],
+          "structural_note": "The decorative capital R is the first letter, next to printed capital A and lowercase tioni; no duplicate R.",
+          "source_region_bbox": [
+            1076,
+            2650,
+            5483,
+            3361
+          ],
+          "region": "printed-body-including-illustrated-initial-and-blank-name-area"
+        },
+        {
+          "id": "p0001-r04-l002",
+          "text": "privilegii laudibus, et honoribus decorentur, quorum vestigia secutus est",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [
+            {
+              "form": "unfilled space",
+              "kind": "blank-form-field",
+              "position": "right of secutus est; continued in the left indentation before qui on next physical line",
+              "after": 73,
+              "certainty": "clear",
+              "display": ""
+            }
+          ],
+          "source_kind": "form-line",
+          "structural_note": "One intentionally unfilled recipient-name field begins after secutus est and extends into the indentation before qui on p0001-r04-l003. No name or writing observed; not a text gap.",
+          "source_region_bbox": [
+            1076,
+            2650,
+            5483,
+            3361
+          ],
+          "region": "printed-body-including-illustrated-initial-and-blank-name-area",
+          "table_cells": {
+            "recipient_name": null
+          }
+        },
+        {
+          "id": "p0001-r04-l003",
+          "text": "qui cum Physicae, ac Medicinae summopere studuerit, et operam suam impenderit, efflagi-",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "table_cells": {},
+          "structural_note": "Indent begins after the unfilled recipient-name field anchored at p0001-r04-l002; reading projection re-joins efflagi- with tavit in next physical line.",
+          "source_region_bbox": [
+            1076,
+            2650,
+            5483,
+            3361
+          ],
+          "region": "printed-body-including-illustrated-initial-and-blank-name-area",
+          "reading_join_next": {
+            "target": "p0001-r04-l004",
+            "tail": "efflagi-",
+            "head": "tavit",
+            "kind": "printed-line-end-word-division"
+          }
+        },
+        {
+          "id": "p0001-r04-l004",
+          "text": "tavit ab Excellentissimis Medicinae Civitatis Florentiae Doctoribus, et Examinatoribus in eorum solita Audientia in",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            1076,
+            2650,
+            5483,
+            3361
+          ],
+          "region": "printed-body-including-illustrated-initial-and-blank-name-area"
+        },
+        {
+          "id": "p0001-r04-l005",
+          "text": "sufficienti numero congregatis, ut de se periculum facerent, quo idoneus ad Medicinam exercendam ab omnibus ha-",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            1076,
+            2650,
+            5483,
+            3361
+          ],
+          "region": "printed-body-including-illustrated-initial-and-blank-name-area",
+          "structural_note": "Reading projection re-joins ha- with beatur in next physical line.",
+          "reading_join_next": {
+            "target": "p0001-r04-l006",
+            "tail": "ha-",
+            "head": "beatur",
+            "kind": "printed-line-end-word-division"
+          }
+        },
+        {
+          "id": "p0001-r04-l006",
+          "text": "beatur. Hi itaque perspecta probataque in arte Medica illius peritia, declararunt ipsum ad Medicinam faciendam ido-",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            1076,
+            2650,
+            5483,
+            3361
+          ],
+          "region": "printed-body-including-illustrated-initial-and-blank-name-area",
+          "structural_note": "Reading projection re-joins ido- with neum in next physical line.",
+          "reading_join_next": {
+            "target": "p0001-r04-l007",
+            "tail": "ido-",
+            "head": "neum",
+            "kind": "printed-line-end-word-division"
+          }
+        },
+        {
+          "id": "p0001-r04-l007",
+          "text": "neum, et hoc virtutis suae testimonio decorandum. In quorum &c.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "line",
+          "source_region_bbox": [
+            1076,
+            2650,
+            5483,
+            3361
+          ],
+          "region": "printed-body-including-illustrated-initial-and-blank-name-area"
+        }
+      ]
+    },
+    {
+      "id": "https://iiif.wellcomecollection.org/presentation/b28567936/canvases/B28567936_0002.JP2",
+      "label": "Verso - folded outer title",
+      "image_sha256": "f5d0c353ff8bfc99cbfdf4d2fb2b3a389f17d7f535bdbe40a5181d939f24d94b",
+      "state": "reviewed",
+      "note": "Outer folded title is two actual inked lines. At right foot of A on DIPLOMA there is a tiny dark point, much smaller than the capital; uncertain whether intentional printed period or type/ink artifact. Second title line clearly APPROBATIONIS IN CLINICA. Other verso areas inspected: folds and modern-looking repair strips, reversed uninked imprint of recto title, left-right reversed letters of recto body, copied crest relief; not new type, no separate handwritten content seen.",
+      "columns": [
+        {
+          "id": "p0002-r01-l001",
+          "text": "DIPLOMA.",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [
+            {
+              "start": 0,
+              "end": 8,
+              "reading": "DIPLOMA.",
+              "candidates": [
+                "DIPLOMA"
+              ],
+              "reason": "末 A 右下可見一微小獨立黑點，大小與大字不成比例，可能為墨點而非句末標點；暫照可見形錄點。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            4964,
+            742,
+            6196,
+            1205
+          ],
+          "region": "outer-fold-printed-title",
+          "structural_note": "Final period provisionally transcribed; compare the source image before citation. Its intentional status remains uncertain."
+        },
+        {
+          "id": "p0002-r01-l002",
+          "text": "APPROBATIONIS IN CLINICA",
+          "layer": "main",
+          "in_reading": true,
+          "bbox": null,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "source_kind": "heading",
+          "source_region_bbox": [
+            4964,
+            742,
+            6196,
+            1205
+          ],
+          "region": "outer-fold-printed-title"
+        }
+      ]
+    }
+  ],
+  "version_doi": "10.5281/zenodo.25151899",
+  "concept_doi": "10.5281/zenodo.25151898"
+}
